@@ -1,0 +1,162 @@
+/* html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+#root {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    margin-top: auto;
+} */
+
+main {
+    padding-bottom: 5rem !important;
+}
+
+body,
+#root {
+    overflow-x: hidden;
+    /* position: relative; */
+}
+
+.custom_tab a {
+    font-size: 0.8rem;
+    font-weight: 700;
+    border-radius: 0.25rem;
+    background-color: #f7f7f7;
+    border-color: transparent;
+    color: #757575;
+    transition: background-color 1.5s ease;
+}
+
+.custom_tab {
+    .active {
+        background-color: #d5e6ff;
+        color: #285192;
+        border-color: transparent;
+    }
+
+    li {
+        list-style: none;
+    }
+
+    /* .btn:active {
+        background-color: #e3ebf7 !important;
+        color: #285192 !important;
+        border-color: transparent !important;
+    } */
+}
+
+.Lform {
+    padding: 4rem;
+    margin-top: 3rem !important;
+    margin-bottom: 3rem !important;
+}
+
+/* .login button {
+    padding: 0.5rem 5.5rem;
+}
+
+.register button {
+    padding: 0.5rem 5.5rem;
+} */
+
+.social_btn button {
+    color: #3b71ca;
+    font-weight: bolder;
+    font-family: "Font Awesome 6 Brands";
+    background: transparent;
+    border: unset;
+}
+
+/* .form-outline {
+    padding: 0rem 4rem;
+} */
+
+.form-outline input {
+    font-size: 1rem;
+    font-weight: 400;
+    border-radius: 0.22rem;
+    border-color: #0000001a;
+    padding: 0.25rem 0.5rem;
+}
+
+.remember {
+
+    input,
+    label {
+        font-weight: 400;
+    }
+
+    .form-check-input {
+        /* background-color: #fff; */
+        border: .125rem solid rgba(0, 0, 0, .25);
+
+    }
+}
+
+.forgot a {
+    font-weight: 400;
+}
+
+.register a,
+.login a,
+.logout span {
+    cursor: pointer;
+}
+
+.signin_btn {
+    border-radius: 0.29rem;
+    background-color: #3b71ca;
+    font-weight: 500;
+    border-color: #0000001a;
+    font-size: 1rem;
+    color: #fff;
+    box-shadow: 0 4px 9px -4px;
+    cursor: pointer;
+}
+
+.member {
+    color: #0d6efd;
+    cursor: pointer;
+    font-weight: 400;
+}
+
+.cursor-not-allowed {
+    cursor: not-allowed;
+}
+
+.icon a:hover {
+    background-color: unset;
+    border: unset;
+}
+
+.icon a i {
+    transition: transform 0.3s ease;
+    color: rgb(117, 117, 117);
+    font-size: 1.3rem;
+
+}
+
+.icon a i:hover {
+    transform: scale(1.05);
+    color: rgb(0, 0, 0);
+}
+
+.cardEffect {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cardEffect:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, .12), 0 4px 8px rgba(0, 0, 0, .06);
+}

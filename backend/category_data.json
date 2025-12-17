@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Festival",
+        "slug": "festival",
+        "description": "A festival is a periodic, organized event celebrating something specific, such as a religious holiday, a cultural tradition, or a theme like music or food, often marked by communal gatherings, feasting, special ceremonies, and often a public holiday."
+    },
+    {
+        "name": "Events",
+        "slug": "events",
+        "description": "An event description is a concise, informative, and persuasive piece of writing that provides potential attendees with the essential details about an event, answering the 5 W's (Who, What, When, Where, and Why) to motivate them to attend."
+    },
+    {
+        "name": "News",
+        "slug": "news",
+        "description": "A news description is an account of an event or information about what is happening currently, characterized by being out of the ordinary, surprising, and significant to a large number of people."
+    },
+    {
+        "name": "Learning",
+        "slug": "learning",
+        "description": "Learning is the lifelong process of acquiring new information, knowledge, skills, behaviors, and attitudes, typically through experience, study, practice, and interaction with the environment."
+    },
+    {
+        "name": "Entertainment",
+        "slug": "entertainment",
+        "description": "Entertainment is any activity, event, or idea that holds an audience's attention, provides pleasure, or causes amusement, such as films, music, shows, sports, and games. The word originally meant to hold together or support, evolving to mean to amuse or distract"
+    }
+]

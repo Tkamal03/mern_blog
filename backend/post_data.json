@@ -1,0 +1,47 @@
+[
+    {
+        "title": "Happy Pongal",
+        "content": "Happy to share this Gift to you ALL 🎁.",
+        "category": "Festival",
+        "author": "Kam Code",
+        "image": "file:///D:/K_Code/MERN/Pongal.avif",
+        "createdAt": "2025-09-13T11:38:55.453Z",
+        "updatedAt": "2025-09-13T11:38:55.453Z"
+    },
+    {
+        "title": "Happy Christmas",
+        "content": "Happy Merry Christmas to All ❄️🎄❄️. Warmest greetings of this festive season and best wishes for Happiness in the New Year",
+        "category": "Festival",
+        "author": "Kam Code",
+        "image": "file:///D:/K_Code/MERN/Christmas.webp",
+        "createdAt": "2025-09-13T11:38:55.453Z",
+        "updatedAt": "2025-09-13T11:38:55.453Z"
+    },
+    {
+        "title": "Happy Ramadan",
+        "content": "“The Qur’an is a divine map, a flashlight in the dark night, a compass that leads us back to the home we left so long ago.”",
+        "category": "Festival",
+        "author": "Kam Code",
+        "image": "file:///D:/K_Code/MERN/Ramadan.avif",
+        "createdAt": "2025-09-13T11:38:55.453Z",
+        "updatedAt": "2025-09-13T11:38:55.453Z"
+    },
+    {
+        "title": "Happy Holi",
+        "content": "May the spirit of Holi bring peace, prosperity, and happiness to all. Wishing you a colorful celebration ahead!",
+        "category": "Festival",
+        "author": "Kam Code",
+        "image": "file:///D:/K_Code/MERN/Holi.jpg",
+        "createdAt": "2025-09-13T11:38:55.453Z",
+        "updatedAt": "2025-09-13T11:38:55.453Z"
+    },
+    {
+        "title": "Happy Diwali",
+        "content": "May the joy, cheer, mirth and merriment of this divine festival surround you forever. May the happiness that this season brings",
+        "category": "Festival",
+        "author": "Kam Code",
+        "image": "file:///D:/K_Code/MERN/Diwali.webp",
+        "createdAt": "2025-09-13T11:38:55.453Z",
+        "updatedAt": "2025-09-13T11:38:55.453Z"
+    }
+]

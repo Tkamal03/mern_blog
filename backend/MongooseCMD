@@ -1,0 +1,18 @@
+//Retrive all Category data
+const categories = db.categories.find({}).toArray();
+
+//Map of category name to their ID
+const categoryMap = {};
+categories.forEach(category => {
+  categoryMap[category.name] = category._id;
+})
+
+//Update Posts with category ID
+db.posts.find({}).forEach(post => {
+  const categoryId = categoryMap[post.category];
+  if(categoryId){
+    db.posts.updateOne({_id: post._id}, {$set: {category: categoryId}});
+  }
+})
+
+
